@@ -1,5 +1,7 @@
+
+
 # cityscapes-preprocess
-Cityscapes Dataset proprocessing code for **CASENet**
+Cityscapes Dataset preprocessing code for **CASENet**
 
 ### License
 
